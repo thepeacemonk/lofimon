@@ -1,0 +1,82 @@
+<!doctype html>
+<html class="ags-booting">
+<head>
+<meta charset="utf-8">
+<style>html,body{background:/*__AGS_BOOT_BG__*/}.ags-booting .ags-shell{visibility:hidden}</style>
+<style>/*__AGS_CSS__*/</style>
+</head>
+<body>
+<div class="ags-shell" id="agsShell">
+  <aside class="ags-panel ags-rail">
+    <div class="ags-brand">
+      <div class="ags-brand-mark">
+        <img id="agsBrandLogo" alt="">
+      </div>
+      <div class="ags-brand-copy">
+        <b>Lofimon</b>
+        <small>lofi.town · Focumon</small>
+      </div>
+    </div>
+
+    <nav id="agsNav" class="ags-nav" aria-label="Settings"></nav>
+
+    <div class="ags-rail-bottom">
+      <div class="ags-meta-list">
+        <div class="ags-bridge" id="agsBridge">
+          <span class="ags-bridge-icon" id="agsBridgeIcon" aria-hidden="true"></span>
+          <span class="ags-bridge-label" id="agsBridgeText">Checking…</span>
+          <span class="ags-bridge-ver" id="agsBridgeVer"></span>
+        </div>
+        <button class="ags-donate" id="agsDonate" type="button" title="https://buymeacoffee.com/peacemonk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" y1="2" x2="6" y2="4"/>
+            <line x1="10" y1="2" x2="10" y2="4"/>
+            <line x1="14" y1="2" x2="14" y2="4"/>
+          </svg>
+          <span>Buy me a coffee</span>
+        </button>
+      </div>
+
+      <div class="ags-rail-actions">
+        <div class="ags-autosave" id="agsAutosave" data-state="idle" role="status" aria-live="polite">
+          <span class="ags-dot" aria-hidden="true"></span>
+          <span id="agsAutosaveText">Saved</span>
+        </div>
+        <button class="ags-done" id="agsDone" type="button">Done</button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="ags-panel ags-main">
+    <div class="ags-page-scroll">
+      <div class="ags-content">
+        <header class="ags-page-head">
+          <div class="ags-page-title-wrap">
+            <h1 id="agsPageTitle"></h1>
+            <p id="agsPageDesc"></p>
+          </div>
+          <div class="ags-head-actions" id="agsHeadActions"></div>
+        </header>
+        <div class="ags-page" id="agsPage"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<dialog class="ags-dialog" id="agsConfirmDialog" aria-labelledby="agsConfirmTitle" aria-describedby="agsConfirmDesc">
+  <form method="dialog" class="ags-dialog-card">
+    <h2 id="agsConfirmTitle">Reset settings?</h2>
+    <p id="agsConfirmDesc">All Lofimon preferences will return to their default values. Your backups will not be deleted.</p>
+    <div class="ags-dialog-actions">
+      <button class="ags-btn" value="cancel" type="submit">Cancel</button>
+      <button class="ags-btn is-danger-solid" value="confirm" type="submit">Reset defaults</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="ags-toast" id="agsToast" role="status" aria-live="polite"></div>
+<script>const AGS_CONTEXT=/*__AGS_CONTEXT__*/null;/*__AGS_JS__*/</script>
+</body>
+</html>
